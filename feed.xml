@@ -8,9 +8,17 @@
     <atom:link href="https://luchunhua666-droid.github.io/bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人定制的粤语与英语双语播客，用来一边学感兴趣的新主题，一边练粤语和英语听力。</description>
     <language>zh-hk</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:30:34 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:48:21 +0800</lastBuildDate>
     <itunes:author>粤语老师</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>EP001 老王来了·思想体系全编：总纲（粤语 + 英语）</title>
+      <description>根据《老王来了·思想体系全编》上篇极简精华版的总纲制作。每一句先由香港粤语女声晓佳朗读，再由美式英语男声 Steffan 朗读对应英文。</description>
+      <enclosure url="https://luchunhua666-droid.github.io/bilingual-podcast/episodes/ep001-laowang-overview.mp3" length="3926444" type="audio/mpeg"/>
+      <guid isPermaLink="false">bilingual-podcast-ep001-laowang-overview.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 21:48:21 +0800</pubDate>
+      <itunes:duration>04:05</itunes:duration>
+    </item>
     <item>
       <title>EP000 试听测试：粤语 + 英语双语播客</title>
       <description>第一条流程测试音频，验证 Grok 网页版双语朗读截取与 AntennaPod RSS 订阅。</description>
