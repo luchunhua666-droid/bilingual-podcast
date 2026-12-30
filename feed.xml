@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>粤英双语学习播客</title>
+    <link>https://luchunhua666-droid.github.io/bilingual-podcast/</link>
+    <atom:link href="https://luchunhua666-droid.github.io/bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>个人定制的粤语与英语双语播客，用来一边学感兴趣的新主题，一边练粤语和英语听力。</description>
+    <language>zh-hk</language>
+    <lastBuildDate>Wed, 30 Dec 2026 19:30:34 +0800</lastBuildDate>
+    <itunes:author>粤语老师</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>EP000 试听测试：粤语 + 英语双语播客</title>
+      <description>第一条流程测试音频，验证 Grok 网页版双语朗读截取与 AntennaPod RSS 订阅。</description>
+      <enclosure url="https://luchunhua666-droid.github.io/bilingual-podcast/episodes/ep000-test.mp3" length="162476" type="audio/mpeg"/>
+      <guid isPermaLink="false">bilingual-podcast-ep000-test.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 19:30:34 +0800</pubDate>
+      <itunes:duration>00:10</itunes:duration>
+    </item>
+  </channel>
+</rss>
